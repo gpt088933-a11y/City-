@@ -1,0 +1,84 @@
+[
+  {
+    "id": "region_coastal_marine",
+    "name": "Key Lento & Southern Reefs",
+    "group": "A",
+    "function": "Coastal boulevard corridor, terminal monument plaza, and submerged marine shelf",
+    "provenance": "designed",
+    "polygon": [
+      [-980, 320],
+      [-60, 320],
+      [60, 1020],
+      [-980, 1020]
+    ]
+  },
+  {
+    "id": "region_west_bluffs",
+    "name": "West Cape & Headlands",
+    "group": "B",
+    "function": "Elevated coastal promontory, rocky shoals, shipwreck reef, and bluffside landmark",
+    "provenance": "designed",
+    "polygon": [
+      [-1080, -480],
+      [-560, -480],
+      [-560, 290],
+      [-1080, 290]
+    ]
+  },
+  {
+    "id": "region_kalaga_highlands",
+    "name": "Mount Kalaga & Grassrivers",
+    "group": "B",
+    "function": "Highland ridge peak, switchback trail network, wetland marsh, crater lake, and quarry mine",
+    "provenance": "designed",
+    "polygon": [
+      [-860, -1040],
+      [-30, -1040],
+      [-30, -120],
+      [-540, -120],
+      [-540, -500],
+      [-860, -500]
+    ]
+  },
+  {
+    "id": "region_lummox_valley",
+    "name": "Lummox County Valley",
+    "group": "B",
+    "function": "Rural township grid, county hall, depot, and inland crossroads",
+    "provenance": "designed",
+    "polygon": [
+      [-10, -600],
+      [420, -600],
+      [420, -290],
+      [-10, -290]
+    ]
+  },
+  {
+    "id": "region_northern_farmlands",
+    "name": "Ambrosia Farms & Ranches",
+    "group": "C",
+    "function": "Terraced agriculture, ranch compounds, and northern ridge access",
+    "provenance": "designed",
+    "polygon": [
+      [-10, -1040],
+      [880, -1040],
+      [880, -480],
+      [440, -480],
+      [440, -620],
+      [-10, -620]
+    ]
+  },
+  {
+    "id": "region_port_gellhorn",
+    "name": "Port Gellhorn & Motorsport Basin",
+    "group": "C",
+    "function": "Deep-water harbor, container logistics, road course, oval speedway, mud park, and cliffside stronghold",
+    "provenance": "designed",
+    "polygon": [
+      [80, -270],
+      [1040, -270],
+      [1040, 920],
+      [80, 920]
+    ]
+  }
+]

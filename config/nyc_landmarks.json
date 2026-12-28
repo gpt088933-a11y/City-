@@ -1,0 +1,112 @@
+[
+  {
+    "id": "skyline_overview",
+    "name": "Manhattan Skyline",
+    "district": "Midtown & Lower Manhattan",
+    "realHeightMeters": 541.3,
+    "modelHeightMeters": 206,
+    "source": "Overview vista facing One WTC, Empire State, Chrysler, 432 Park & Central Park",
+    "cameraPos": [640, 220, 920],
+    "cameraTarget": [-20, 58, 120],
+    "summary": "Wide establishing view over the East River, Brooklyn Bridge, Lower Manhattan, Midtown spires, and Central Park canopy."
+  },
+  {
+    "id": "one_wtc",
+    "name": "One World Trade Center",
+    "district": "Financial District",
+    "realHeightMeters": 541.3,
+    "modelHeightMeters": 206,
+    "source": "Wikipedia / CTBUH (roof 417.0 m, pinnacle 541.3 m / 1,776 ft)",
+    "cameraPos": [-290, 145, 760],
+    "cameraTarget": [-105, 86, 560],
+    "summary": "Eight-triangular-face chamfered antiprism glass tower atop a cubic podium, crowned by its circular mechanical ring and spire, beside the twin Memorial reflecting pools."
+  },
+  {
+    "id": "empire_state",
+    "name": "Empire State Building",
+    "district": "Midtown South",
+    "realHeightMeters": 443.2,
+    "modelHeightMeters": 168,
+    "source": "Wikipedia / Britannica (roof 381.0 m, pinnacle 443.2 m / 1,454 ft)",
+    "cameraPos": [235, 118, 305],
+    "cameraTarget": [0, 74, 150],
+    "summary": "Classic 1931 Art Deco limestone tower with multi-tier 1916-zoning setbacks, vertical recessed window piers, observation crown, mooring mast, and antenna spire."
+  },
+  {
+    "id": "chrysler_building",
+    "name": "Chrysler Building",
+    "district": "Midtown East",
+    "realHeightMeters": 319.0,
+    "modelHeightMeters": 121,
+    "source": "Wikipedia (spire 319.0 m / 1,046 ft)",
+    "cameraPos": [335, 108, 165],
+    "cameraTarget": [155, 68, 70],
+    "summary": "Art Deco icon crowned with seven terraced radiating sunburst arches, recessed triangular window cutouts, eagle gargoyle offsets, and needle spire."
+  },
+  {
+    "id": "park_432",
+    "name": "432 Park Avenue",
+    "district": "Billionaires' Row / Midtown",
+    "realHeightMeters": 425.5,
+    "modelHeightMeters": 162,
+    "source": "Wikipedia / Rafael Viñoly Architects (425.5–426.0 m)",
+    "cameraPos": [265, 128, 70],
+    "cameraTarget": [125, 80, -35],
+    "summary": "Ultra-slender supertall square residential shaft featuring a crisp uniform grid of recessed square window bays and open double-height mechanical wind floors."
+  },
+  {
+    "id": "flatiron",
+    "name": "Flatiron Building",
+    "district": "Flatiron / Madison Square",
+    "realHeightMeters": 86.9,
+    "modelHeightMeters": 46,
+    "source": "Wikipedia (86.9–93.6 m / 285–307 ft)",
+    "cameraPos": [110, 48, 415],
+    "cameraTarget": [-12, 24, 295],
+    "summary": "Iconic triangular Renaissance Revival wedge anchoring Fifth Avenue and Broadway beside Madison Square Park trees."
+  },
+  {
+    "id": "central_park",
+    "name": "Central Park",
+    "district": "Uptown / Midtown Border",
+    "realHeightMeters": 0,
+    "modelHeightMeters": 18,
+    "source": "Wikipedia (4.0 km × 0.8 km, 843 acres)",
+    "cameraPos": [-295, 138, -28],
+    "cameraTarget": [0, 12, -290],
+    "summary": "Sculpted rolling park terrain featuring The Reservoir, The Lake, Bow Bridge, meadows, winding footpaths, and hundreds of multi-species 3D trees."
+  },
+  {
+    "id": "brooklyn_bridge",
+    "name": "Brooklyn Bridge",
+    "district": "East River Crossing",
+    "realHeightMeters": 84.3,
+    "modelHeightMeters": 46,
+    "source": "Wikipedia (towers 82.9–84.3 m, main span 486.3 m)",
+    "cameraPos": [430, 62, 740],
+    "cameraTarget": [375, 22, 540],
+    "summary": "Historic hybrid cable-stayed suspension bridge with twin Gothic double-arch stone towers, catenary main cables, vertical suspenders, and diagonal stay fans."
+  },
+  {
+    "id": "statue_of_liberty",
+    "name": "Statue of Liberty",
+    "district": "Liberty Island / Upper Bay",
+    "realHeightMeters": 93.0,
+    "modelHeightMeters": 48,
+    "source": "NPS / Wikipedia (pedestal 46.9 m, statue 46.1 m, total 93.0 m)",
+    "cameraPos": [-28, 38, 1175],
+    "cameraTarget": [-135, 22, 1055],
+    "summary": "Star-shaped Fort Wood bastion base, tiered classical granite pedestal with recessed colonnade arches, and sculpted robed copper figure with crown rays and torch."
+  },
+  {
+    "id": "brownstone_row",
+    "name": "Brownstones & SoHo Lofts",
+    "district": "Greenwich Village / Brooklyn",
+    "realHeightMeters": 18.0,
+    "modelHeightMeters": 18,
+    "source": "NYC Landmarks / Traditional 18–20 ft lot width × 100 ft depth, 3–5 stories",
+    "cameraPos": [-108, 22, 468],
+    "cameraTarget": [-108, 12, 320],
+    "summary": "Street-level architectural block of brownstone rowhouses with elevated front stoops, bay windows, cast-iron SoHo lofts, fire escapes, and sidewalk plane trees."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "sourceReliefImage": "public/assets/aistudio/jbzy7ucq6jqh1_458f1483.jpg",
+  "sourceCoastlineImage": "public/assets/aistudio/1lyweocq6jqh1_d6c008a6.jpg",
+  "heightmap16BitPng": "public/assets/terrain/heightmap_16bit.png",
+  "resolution": 512,
+  "runtimeResolution": 192,
+  "worldSizeMeters": 2800.0,
+  "minElevationMeters": -25.5,
+  "maxElevationMeters": 180.03,
+  "encodedRangeMeters": [
+    -26.0,
+    182.0
+  ],
+  "seaLevelUint16": 8192,
+  "landAreaFraction": 0.1917
+}

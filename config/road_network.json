@@ -1,0 +1,218 @@
+[
+  {
+    "id": "rd_key_lento_boulevard",
+    "name": "Key Lento Grand Boulevard",
+    "class": "arterial",
+    "width": 28,
+    "sidewalkWidth": 6,
+    "lanes": 4,
+    "hasDashedCenterline": true,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [-220, 840],
+      [-220, 620],
+      [-220, 340],
+      [-220, 80]
+    ]
+  },
+  {
+    "id": "rd_coastal_causeway",
+    "name": "Calusa Bay Causeway Bridge",
+    "class": "arterial",
+    "width": 18,
+    "sidewalkWidth": 2.5,
+    "lanes": 4,
+    "hasDashedCenterline": true,
+    "bridge": true,
+    "provenance": "designed",
+    "points": [
+      [-185, 360],
+      [-30, 360],
+      [140, 355],
+      [310, 355],
+      [460, 355]
+    ]
+  },
+  {
+    "id": "rd_south_keys_causeway",
+    "name": "Southern Keys Overseas Highway",
+    "class": "arterial",
+    "width": 14,
+    "sidewalkWidth": 2,
+    "lanes": 2,
+    "hasDashedCenterline": true,
+    "bridge": true,
+    "provenance": "designed",
+    "points": [
+      [-220, 860],
+      [-360, 915],
+      [-515, 930],
+      [-680, 905],
+      [-835, 845]
+    ]
+  },
+  {
+    "id": "rd_north_spine_highway",
+    "name": "North Spine Arterial",
+    "class": "arterial",
+    "width": 18,
+    "sidewalkWidth": 2,
+    "lanes": 4,
+    "hasDashedCenterline": true,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [-220, 80],
+      [-150, -30],
+      [0, -140],
+      [95, -290],
+      [160, -450],
+      [215, -620],
+      [250, -760]
+    ]
+  },
+  {
+    "id": "rd_west_causeway",
+    "name": "West Bluff Highway",
+    "class": "secondary",
+    "width": 14,
+    "sidewalkWidth": 1.8,
+    "lanes": 2,
+    "hasDashedCenterline": true,
+    "bridge": true,
+    "provenance": "designed",
+    "points": [
+      [-220, 120],
+      [-390, 120],
+      [-560, 120],
+      [-720, 120]
+    ]
+  },
+  {
+    "id": "rd_port_ring_secondary",
+    "name": "Port Gellhorn Parkway",
+    "class": "secondary",
+    "width": 15,
+    "sidewalkWidth": 2,
+    "lanes": 2,
+    "hasDashedCenterline": true,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [560, 340],
+      [575, 195],
+      [560, 40],
+      [590, -140],
+      [480, -340],
+      [160, -450]
+    ]
+  },
+  {
+    "id": "rd_hideout_coast_road",
+    "name": "Eastern Promontory Causeway",
+    "class": "secondary",
+    "width": 13,
+    "sidewalkWidth": 1.5,
+    "lanes": 2,
+    "hasDashedCenterline": true,
+    "bridge": true,
+    "provenance": "designed",
+    "points": [
+      [620, 360],
+      [675, 495],
+      [715, 600],
+      [760, 680]
+    ]
+  },
+  {
+    "id": "rd_north_loop_highway",
+    "name": "Ambrosia Highland Loop",
+    "class": "secondary",
+    "width": 13,
+    "sidewalkWidth": 1.5,
+    "lanes": 2,
+    "hasDashedCenterline": true,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [250, -760],
+      [430, -745],
+      [620, -680],
+      [765, -490],
+      [785, -295],
+      [590, -140]
+    ]
+  },
+  {
+    "id": "rd_mine_spur",
+    "name": "Macalister Quarry Road",
+    "class": "local",
+    "width": 10,
+    "sidewalkWidth": 0,
+    "lanes": 2,
+    "hasDashedCenterline": false,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [160, -450],
+      [-5, -550],
+      [-95, -645],
+      [-170, -700]
+    ]
+  },
+  {
+    "id": "rd_mud_club_spur",
+    "name": "Mud Club Off-Road Spur",
+    "class": "offroad_track",
+    "width": 9,
+    "sidewalkWidth": 0,
+    "lanes": 1,
+    "hasDashedCenterline": false,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [95, -290],
+      [195, -225],
+      [290, -170]
+    ]
+  },
+  {
+    "id": "rd_grassrivers_boardwalk",
+    "name": "Grassrivers Wetland Trail",
+    "class": "trail",
+    "width": 5,
+    "sidewalkWidth": 0,
+    "lanes": 1,
+    "hasDashedCenterline": false,
+    "bridge": true,
+    "provenance": "designed",
+    "points": [
+      [-150, -30],
+      [-285, -105],
+      [-405, -170],
+      [-460, -210],
+      [-370, -310],
+      [-240, -400]
+    ]
+  },
+  {
+    "id": "rd_kalaga_summit_trail",
+    "name": "Mount Kalaga Switchback Trail",
+    "class": "trail",
+    "width": 4.5,
+    "sidewalkWidth": 0,
+    "lanes": 1,
+    "hasDashedCenterline": false,
+    "bridge": false,
+    "provenance": "designed",
+    "points": [
+      [-460, -210],
+      [-605, -395],
+      [-430, -515],
+      [-615, -595],
+      [-465, -650],
+      [-520, -680]
+    ]
+  }
+]

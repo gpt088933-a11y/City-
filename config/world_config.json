@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "2.0.0",
+  "projectName": "Calusa Coast",
+  "subtitle": "Full-Scale Monochrome Open-World Architecture & Terrain Study",
+  "engine": {
+    "targetEngine": "Web Three.js Preview + Blender OBJ Export",
+    "coordinateConvention": "Right-handed, Y-up, 1 unit = 1 meter (X: West->East, Z: North->South, Y: Elevation)",
+    "provenance": "designed"
+  },
+  "scale": {
+    "playableWidthMeters": 2800,
+    "playableDepthMeters": 2800,
+    "outerSkirtMeters": 6400,
+    "seaLevelY": 0,
+    "minElevationMeters": -24,
+    "maxElevationMeters": 152,
+    "verticalExaggeration": 1.0,
+    "provenance": "designed",
+    "alternativesConsidered": [
+      "4800m x 4800m expanded regional map (higher travel times between coastal keys and interior mountain)",
+      "8000m x 8000m streaming cell world (requires runtime tile streaming server)"
+    ],
+    "estimatedTravelTimes": {
+      "crossWorldVehicleSeconds": 112,
+      "boulevardToPortSeconds": 36,
+      "boulevardToKalagaSummitTrailSeconds": 225,
+      "provenance": "procedural"
+    }
+  },
+  "traversalModes": {
+    "vehicle": true,
+    "pedestrian": true,
+    "boat": true,
+    "offRoad": true,
+    "underwater": true,
+    "provenance": "user_specified"
+  },
+  "materialPolicy": {
+    "singleNeutralGray": true,
+    "baseHex": "#adb0b4",
+    "roughness": 0.87,
+    "metalness": 0.02,
+    "texturesAllowed": false,
+    "imageMapsAllowed": false,
+    "decalsAllowed": false,
+    "colorCodingAllowed": false,
+    "provenance": "user_specified"
+  },
+  "settlements": {
+    "totalRegions": 6,
+    "totalNamedPois": 17,
+    "boulevardBuildingCount": 92,
+    "secondarySettlementCount": 54,
+    "provenance": "designed"
+  },
+  "performanceBudget": {
+    "streamingStrategy": "Merged district geometry groups with instanced maquette vegetation & static baked shadows",
+    "targetFrameRateGpu": 60,
+    "softwareWebglMode": "On-demand coalesced rendering with static-baked shadow map and DPR cap 1.0",
+    "maxActiveDrawCallsTarget": 45,
+    "collisionProxiesPlanned": true,
+    "lodTiersPlanned": ["LOD0 (Hero Architectural)", "LOD1 (District Massing)", "LOD2 (Outer Horizon Skirt)"],
+    "provenance": "designed"
+  },
+  "seed": 42071
+}

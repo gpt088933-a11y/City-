@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Monochrome architectural range input styling */
+input[type="range"].clay-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: #b5b8bd;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].clay-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #1c1e21;
+  border: 2px solid #f5f6f7;
+  cursor: pointer;
+}
+
+input[type="range"].clay-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #1c1e21;
+  border: 2px solid #f5f6f7;
+  border-radius: 0;
+  cursor: pointer;
+}
